@@ -1,0 +1,25 @@
+============================================================
+RESNET50 PERFORMANCE METRICS
+============================================================
+
+OVERALL METRICS:
+Accuracy:  97.56%
+Precision: 97.70%
+Recall:    97.56%
+F1-Score:  97.56%
+
+PER-CLASS METRICS:
+glioma: Precision=99.3%, Recall=91.3%, F1=95.1%
+meningioma: Precision=91.5%, Recall=98.7%, F1=95.0%
+pituitary: Precision=100.0%, Recall=99.7%, F1=99.8%
+notumor: Precision=99.5%, Recall=99.8%, F1=99.6%
+
+Confusion Matrix:
+274 26 0 0
+2 302 0 2
+0 1 299 0
+0 1 0 404
+
+Total samples: 1311
+Correct predictions: 1279
+Accuracy: 97.56%

@@ -1,0 +1,76 @@
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Environment variables
+
+.env
+
+# Dataset folders and image datasets
+
+dataset/
+datasets/
+data/
+Training/
+Testing/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# Allow result images to be uploaded
+
+!results/*.png
+!results/*.jpg
+!results/*.jpeg
+!visualization/*.png
+!visualization/*.jpg
+!visualization/*.jpeg
+
+# Model weight files
+
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.joblib
+
+# Logs and outputs
+
+*.log
+runs/
+outputs/
+checkpoints/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+
+.vscode/
+.idea/
+
+# Compressed files
+
+*.zip
+*.rar
+*.7z
